@@ -117,3 +117,11 @@ table{border-collapse:collapse;width:100%;font-size:16px}.kv{margin:14px 0;borde
 #xemthu .canh{position:absolute}
 @media(min-width:900px){.hai{display:grid;grid-template-columns:3fr 2fr;gap:0 40px;align-items:start}.dau h1{font-size:128px}}
 @media(prefers-reduced-motion:reduce){.giat,.canh.glitch::before,#tt i,.duam i{animation:none}.canh.glitch::before{opacity:0}.chong p{animation-duration:.01s}}
+
+/* câu hỏi lớn của màn */
+.hoi{margin-top:22px;padding:16px 16px 14px;border:2px solid var(--muc);background:var(--nen2)}
+.hoi h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px;font-size:20px;line-height:1.3}.hoi h2 span{font-size:14.5px;font-weight:500;color:var(--mo)}
+.hoi ol{margin:0;padding-left:24px;font-size:17px;font-weight:600;line-height:1.4}.hoi li{margin-bottom:8px}.hoi li::marker{color:var(--do)}
+.hoi p{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--ke);font-size:15px}
+.doc-to ol{margin:0 0 10px;padding-left:26px}.doc-to li{margin-bottom:6px}
+.hoi-gm{margin:14px 0;border-block:1px solid var(--ke)}.hoi-gm summary{padding:12px 0;font-weight:600;cursor:pointer}
