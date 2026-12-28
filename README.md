@@ -12,3 +12,4 @@ Chạy trên máy: `node tools/serve.mjs`, rồi mở `http://localhost:5184`. T
 Đồng bộ qua bảng `room_states` trên Supabase, cấu hình trong `supabase-config.js`. Trang phải mở bằng https hoặc localhost.
 
 Mã QR vẽ bằng [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT).
+ 
